@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  chef-ia:
+    build: .
+    container_name: chef_ia_final
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    environment:
+      - FLASK_ENV=development
